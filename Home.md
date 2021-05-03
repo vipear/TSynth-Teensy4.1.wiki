@@ -29,9 +29,14 @@ The oscilloscope pictures below show the TSynth output with exponential envelope
 | Negative Curvature Attack | Positive Curvature Attack |
 |:---:|:---:|
 | <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_n1.jpeg"  height="300" width="500" ></a> | <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_p1.jpeg"  height="300" width="500" ></a> |
+Curve Parameter = -1 | Curve Parameter=+1 |
 <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_n2.jpeg"  height="300" width="500" ></a> | <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_p2.jpeg" height="300" width="500" ></a> |
+Curve Parameter = -2 | Curve Parameter=+2 |
 <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_n2.jpeg"  height="300" width="500" title="hoo"></a> | <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_p2.jpeg"  height="300" width="500" ></a> |
+Curve Parameter = -4 | Curve Parameter=+4 |
 <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_n4.jpeg"  height="300" width="500" ></a> | <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_p4.jpeg" align="bottom" height="300" width="500" ></a> |
+Curve Parameter = -6 | Curve Parameter=+6 |
 <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_n6.jpeg"  height="300" width="500" ></a> | <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_p6.jpeg"  height="300" width="500" ></a> | 
+Curve Parameter = -8 | Curve Parameter=+8 |
 <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_n8.jpeg"  height="300" width="500" ></a> | <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_p8.jpeg"  height="300" width="500" ></a> |
 
