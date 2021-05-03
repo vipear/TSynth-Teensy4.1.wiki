@@ -23,7 +23,7 @@ The oscilloscope pictures below show the TSynth output with exponential envelope
 <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_0.jpeg" align="bottom" height="300" width="500" ></a>
 
 <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_n1.jpeg" align="left" height="300" width="500" ></a>
-
+___
 <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_p1.jpeg" align="bottom" height="300" width="500" ></a>
 
 <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_n2.jpeg" align="left" height="300" width="500" ></a>
