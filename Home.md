@@ -15,6 +15,7 @@ The addition of the public function setEnvTyp(int8_t) has been added to allow co
 This signed integer is a direct muliplier in the exponential term. The curve is adjusted to have the attack endpoints start at 0 and end at 1.0 (normalized) in the specified attack time.
 The curve values are restricted from -8 through +8. Any other value (-128 default)  sets operation to the original linear envelope.
 The amplitude and filter envelopes have separate settings and are accessed through the Settings menu.
+
 TODO:
 1. Consolidate linear and exponential parameters variables with unions to save some RAM.
 1. Evaluate range of useable curve parameters and reduce if possible.
