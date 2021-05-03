@@ -23,8 +23,10 @@ The envelope generator under development is shown in the following figure.
 <a href="url"><img style="vertical-align:middle" src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/exponential_envelope_curves.png" align="bottom" height="300" width="500" ></a>
 
 The oscilloscope pictures below show the TSynth output with exponential envelope set to various attack settings.
-
-<a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_0.jpeg" align="bottom" height="300" width="500" ></a>
+| Linear Attack |
+|:---:|
+<| a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_0.jpeg" align="bottom" height="300" width="500" ></a> |
+Cure Parameter=0 |
 
 | Negative Curvature Attack | Positive Curvature Attack |
 |:---:|:---:|
