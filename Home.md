@@ -1,3 +1,5 @@
+
+
 # Exponential Envelope Development
 ## Introduction
 As of V2.15 the envelope generators on the TSynth utilize linear ramps for each state.
@@ -8,7 +10,7 @@ The goals of this development are:
 1. Retain delay and hold functionality
 1. Provide isSustain() function using same delay parameter although transition from decay to sustain is arbitrary.
 1. Provide means to switch control between the original ramp and new exponential generators for filter and amplitude.
-1. Control of attack shape (positive and  negative curvature.
+1. Control of attack shape (positive and  negative curvature).
 ## Implementation
 The envelope object is a modification of PJRC's effect_envelope.cpp source code. The AudioEffectEnvelope class is redefined as AudioEffectEnvelopeTS as the AudioSynthWaveform and AudioSynthWaveformModulated classes are redefined.
 The addition of the public function setEnvTyp(int8_t) has been added to allow control of the attack curve.
@@ -26,18 +28,18 @@ TODO:
 The TSynth currently can only generate linear envelopes for both the amplitude and filter control.
 The following oscilloscope picture shows an example of the linear ramp envelope generator.
 
- <a href="url"><img style="vertical-align:middle" src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_linear.jpeg" align="bottom" height="300" width="500" ></a>
+<a href="url"><img style="margin: auto" src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_linear.jpeg"  height="300" width="500" ></a>
 
 At the least I did not like the sound of the release. It was not natural as the volume dropped off too quickly.
 ## Exponential Envelope
 The envelope generator under development generates the following curves:
 
-<a href="url"><img style="vertical-align:middle" src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/exponential_envelope_curves.png" align="bottom" height="300" width="500" ></a>
+<a href="url"><img style="vertical-align:middle" src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/exponential_envelope_curves.png" height="300" width="500" ></a>
 
 The oscilloscope pictures below show the TSynth output with exponential envelope set to various attack settings.
 | Linear Attack |
 |:---:|
-| <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_0.jpeg" align="bottom" height="300" width="500" ></a> |
+| <a href="url"><img src="https://github.com/vipear/TSynth-Teensy4.1/blob/6a533ff58136686a4bbabce70d4736c5268fb616/pics/env_exp_0.jpeg"  height="300" width="500" ></a> |
 Curve Parameter=0 |
 
 | Negative Curvature Attack | Positive Curvature Attack |
