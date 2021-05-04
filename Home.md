@@ -23,7 +23,7 @@ TODO:
 1. Evaluate range of useable curve parameters and reduce if possible.
 1. Evaluate how so store settings. Currenty stored in EEPROM settings. Should it be a patch setting?
 1. Determine mapping of linear time settings to exponential time constants . Exponential time constants are set to 1/2 of the linear time settings as a 1 to 1 mapping seemed too long (one time constant => 63.2% of reaching target, currently 2 time constants reaching 86.5% of target in set time interval)
-1. Possibly put the macros supporting #define FOR_EACH_OSC(CMD) into a separate include file since they are now used in settings.h along with the main file. Currently they are duplicated. Perhaps there is another alternative for setting the parameters. 
+1. Possibly put the macros supporting #define FOR_EACH_OSC(CMD) into a separate include file since they are now used in settings.h along with the main file. Currently they are duplicated. Perhaps there is an alternative for setting the parameters. 
 
 ## Original Envelope
 The TSynth currently can only generate linear envelopes for both the amplitude and filter control.
