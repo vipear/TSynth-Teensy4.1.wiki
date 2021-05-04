@@ -21,8 +21,8 @@ The amplitude and filter envelopes have separate settings and are accessed throu
 TODO:
 1. Consolidate linear and exponential parameters variables with unions to save some RAM.
 1. Evaluate range of useable curve parameters and reduce if possible.
-1. Evaluate how parameters are manipulated (patch or global setting).
-1. Write settings to EEPROM (not currently implemented).
+1. How so store settings. Currenty stored in EEPROM settings. Should it be a patch setting?
+1. Determine mapping of linear time settings to exponential time constants . Exponential time constants are set to 1/2 of the linear time settings as a 1 to 1 mapping seemed too long (one time constant => 63.2% of reaching target, currently 2 time constants reaching 86.5% of target)
 1. Possibly put the macros supporting #define FOR_EACH_OSC(CMD) into a separate include file since they are now used in settings.h along with the main file. Currently they are duplicated. Perhaps there is another alternative for setting the parameters. 
 
 ## Original Envelope
