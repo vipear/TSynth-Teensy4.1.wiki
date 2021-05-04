@@ -2,10 +2,10 @@
 
 # Exponential Envelope Development
 ## Introduction
-As of V2.15 the envelope generators on the TSynth utilize linear ramps for each state.
-This limits the 
+As of V2.15 the envelope generators on the TSynth utilize linear ramps for each state. The development of an exponential envelope generator was undertaken to provide at least an experimental platform to use and evaluate a wider range of envelopes.
 
 The goals of this development are: 
+
 1. Retain backward compatibility with previous linear envelope generator.
 1. Retain delay and hold functionality
 1. Provide isSustain() function using same delay parameter although transition from decay to sustain is arbitrary.
@@ -23,6 +23,7 @@ TODO:
 1. Evaluate range of useable curve parameters and reduce if possible.
 1. Evaluate how parameters are manipulated (patch or global setting).
 1. Write settings to EEPROM (not currently implemented).
+1. Possibly put the macros supporting #define FOR_EACH_OSC(CMD) into a separate include file since they are now used in settings.h along with the main file. Currently they are duplicated. Perhaps there is another alternative for setting the parameters. 
 
 ## Original Envelope
 The TSynth currently can only generate linear envelopes for both the amplitude and filter control.
