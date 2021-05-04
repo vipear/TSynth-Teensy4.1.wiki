@@ -14,7 +14,7 @@ The goals of this development are:
 ## Implementation
 The envelope object is a modification of PJRC's effect_envelope.cpp source code. The AudioEffectEnvelope class is redefined as AudioEffectEnvelopeTS as the AudioSynthWaveform and AudioSynthWaveformModulated classes are redefined.
 The addition of the public function setEnvTyp(int8_t) has been added to allow control of the attack curve.
-This signed integer is a direct muliplier in the exponential term. The curve is adjusted to have the attack endpoints start at 0 and end at 1.0 (normalized) in the specified attack time.
+This signed integer is a direct multiplier in the exponential term. The curve is constrained to have the attack endpoints start at 0 and end at 1.0 (normalized) in the specified attack time.
 The curve values are restricted from -8 through +8. Any other value (-128 default)  sets operation to the original linear envelope.
 The amplitude and filter envelopes have separate settings and are accessed through the Settings menu.
 
