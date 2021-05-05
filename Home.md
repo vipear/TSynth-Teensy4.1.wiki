@@ -18,7 +18,7 @@ This signed integer is a direct multiplier in the exponential term. The curve is
 The curve values are restricted from -8 through +8. Any other value (-128 default)  sets operation to the original linear envelope.
 The amplitude and filter envelopes have separate settings and are accessed through the Settings menu.
 
-The curves are generated using 32 bit integer math (32x32 -> 64 shifted) with impulse invariant derived difference equations of the form y(n+1)=k1*y(n)+k2. The constant terms K1 and k2 are calculated with double float calls only when the controls are change and are outside of the audio loop.
+The curves are generated using 32 bit integer math (32x32 -> 64 shifted to 32) with impulse invariant derived difference equations of the form y(n+1)=k1*y(n)+k2. The constant terms k1 and k2 are calculated with double float calls only when the controls are change and are outside of the audio loop.
 
 TODO:
 1. Consolidate linear and exponential class variables with unions to save some RAM.
